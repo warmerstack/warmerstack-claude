@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "warmerstack": {
+      "type": "http",
+      "url": "https://mcp.warmerstack.com/mcp"
+    }
+  }
+}

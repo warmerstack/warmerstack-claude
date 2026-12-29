@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "appSlug": "warmerstack-for-claude",
+  "name": "WarmerStack for Claude",
+  "description": "Curated zero-synthetic-warmup starter workflows for WarmerStack for Claude mapped to live Remote MCP tools and light-only SEP-1865 MCP Apps views.",
+  "prompts": [
+    {
+      "id": "deliverability-and-dns-audit",
+      "title": "Audit DNS auth & 6-ESP placement",
+      "prompt": "Check my sending domains for SPF, DKIM, and DMARC issues, show my 30-day 6-ESP Deliverability Pulse, and review decoupled StackHeat v2 mailbox readiness.",
+      "tools": [
+        "workspace_get_overview",
+        "domains_list_and_check_dns",
+        "mailboxes_list_and_warmup",
+        "deliverability_get_pulse",
+        "placement_list_runs"
+      ],
+      "mcpAppResources": [
+        "ui://warmerstack/deliverability-pulse.html"
+      ],
+      "universalCreditCostSummary": "0 Credits (read-only audit); optional 75-Credit 50-inbox seed test requires 1-click human approval."
+    },
+    {
+      "id": "icp-lead-discovery",
+      "title": "Find & verify B2B ICP prospects",
+      "prompt": "Parse this ICP for VP Revenue and Head of Growth at UK and US B2B SaaS firms (25-200 employees), preview matching prospects at $0, and quote Universal Credits for verifying 50 leads.",
+      "tools": [
+        "leads_parse_icp_preview",
+        "leads_list_and_filter",
+        "credits_get_balance_and_quote",
+        "leads_enrich_and_verify_batch"
+      ],
+      "mcpAppResources": [
+        "ui://warmerstack/lead-icp-batch.html"
+      ],
+      "universalCreditCostSummary": "0 Credits for ICP preview and quote; runs above 25 Credits per call (125 Credits per connection) require 1-click human confirmation."
+    },
+    {
+      "id": "outreach-sequence-drafting",
+      "title": "Draft sequence & run 7-gate preflight",
+      "prompt": "Review my active campaigns, stage a 3-step plain-text cold email sequence diff for our deliverability platform, and prepare a 7-gate launch preflight quote.",
+      "tools": [
+        "campaigns_list_and_metrics",
+        "proposals_and_memory_status",
+        "campaigns_stage_sequence_diff",
+        "deliverability_get_pulse",
+        "campaigns_preflight_and_launch"
+      ],
+      "mcpAppResources": [
+        "ui://warmerstack/sequence-diff-card.html",
+        "ui://warmerstack/preflight-approval.html"
+      ],
+      "universalCreditCostSummary": "0 Credits; live launch strictly requires workspace admin 1-click approval."
+    },
+    {
+      "id": "unibox-reply-triage",
+      "title": "Triage Master Unibox replies",
+      "prompt": "Show my recent positive and question threads in Master Unibox, stage grounded reply drafts for review, suppress any opt-out requests, and check linked CRM deals.",
+      "tools": [
+        "unibox_list_triage_threads",
+        "unibox_stage_or_send_reply",
+        "suppressions_add_optout",
+        "deals_list_pipeline",
+        "deals_move_stage"
+      ],
+      "mcpAppResources": [
+        "ui://warmerstack/unibox-reply-triage.html"
+      ],
+      "universalCreditCostSummary": "0 Credits; staging drafts is reversible and outbound sends always require 1-click human sign-off."
+    },
+    {
+      "id": "executive-pipeline-and-credit-brief",
+      "title": "Executive pipeline & credit brief",
+      "prompt": "Summarize my workspace overview, CRM pipeline stages, 30-day deliverability pulse, pending human approval proposals, and remaining Universal Credit balance.",
+      "tools": [
+        "workspace_get_overview",
+        "credits_get_balance_and_quote",
+        "campaigns_list_and_metrics",
+        "deliverability_get_pulse",
+        "deals_list_pipeline",
+        "proposals_and_memory_status"
+      ],
+      "mcpAppResources": [],
+      "universalCreditCostSummary": "0 Credits (strictly read-only executive snapshot; omits billing figures for client_viewer seats)."
+    }
+  ],
+  "trademarkNotice": "Claude is a trademark of Anthropic, PBC. WarmerStack for Claude is independently developed by WARMERSTACK LTD and is not endorsed by or affiliated with Anthropic, PBC."
+}
