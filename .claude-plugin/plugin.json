@@ -11,7 +11,7 @@
   "homepage": "https://www.warmerstack.com/integrations/ai",
   "repository": "https://github.com/warmerstack/warmerstack-claude",
   "license": "Proprietary",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.warmerstack.com/docs",
   "supportUrl": "https://www.warmerstack.com/contact",
   "privacyPolicyUrl": "https://www.warmerstack.com/privacy",

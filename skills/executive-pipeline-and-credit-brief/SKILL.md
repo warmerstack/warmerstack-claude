@@ -1,23 +1,11 @@
 ---
 name: executive-pipeline-and-credit-brief
 description: Compile a strictly read-only executive briefing covering CRM pipeline stages, campaign reply metrics, 6-ESP deliverability health, pending 2PC approvals, and Universal Credit runway in Claude Artifacts.
-mcp_tools:
-  - workspace_get_overview
-  - credits_get_balance_and_quote
-  - campaigns_list_and_metrics
-  - deliverability_get_pulse
-  - deals_list_pipeline
-  - proposals_and_memory_status
-claude_surfaces:
-  - claude.ai
-  - Claude Desktop
-  - Claude Cowork
-  - Claude Code
-risk_tier: 0
-requires_2pc_for_writes: false
 ---
 
 # Skill: Executive Pipeline, Approvals & Universal Credit Brief
+
+> **WarmerStack MCP Tools:** `workspace_get_overview`, `credits_get_balance_and_quote`, `campaigns_list_and_metrics`, `deliverability_get_pulse`, `deals_list_pipeline`, `proposals_and_memory_status`
 
 ## 1. When to Activate
 
