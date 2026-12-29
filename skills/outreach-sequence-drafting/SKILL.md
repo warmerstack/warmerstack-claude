@@ -1,22 +1,11 @@
 ---
 name: outreach-sequence-drafting
 description: Turn positioning context in Claude Projects or Artifacts into a spam-checked multi-step B2B cold email sequence in WarmerStack, stage the copy diff, and run 7-gate launch preflight for 1-click admin sign-off.
-mcp_tools:
-  - campaigns_list_and_metrics
-  - proposals_and_memory_status
-  - campaigns_stage_sequence_diff
-  - deliverability_get_pulse
-  - campaigns_preflight_and_launch
-claude_surfaces:
-  - claude.ai
-  - Claude Desktop
-  - Claude Cowork
-  - Claude Code
-risk_tier: 2
-requires_2pc_for_writes: true
 ---
 
 # Skill: Outbound Sequence Copy Diff & 7-Gate Preflight
+
+> **WarmerStack MCP Tools:** `campaigns_list_and_metrics`, `proposals_and_memory_status`, `campaigns_stage_sequence_diff`, `deliverability_get_pulse`, `campaigns_preflight_and_launch`
 
 ## 1. When to Activate
 

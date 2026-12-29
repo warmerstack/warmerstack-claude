@@ -1,25 +1,11 @@
 ---
 name: deliverability-and-dns-audit
 description: Audit sending domains (SPF, DKIM, DMARC, MX, tracking SSL), decoupled StackHeat v2 mailbox readiness, and 6-ESP inbox placement in WarmerStack across Claude Artifacts, Cowork, and Claude Code.
-mcp_tools:
-  - workspace_get_overview
-  - domains_list_and_check_dns
-  - mailboxes_list_and_warmup
-  - deliverability_get_pulse
-  - placement_list_runs
-  - domains_stage_remediation
-  - mailboxes_update_warmup_policy
-  - placement_run_seed_test
-claude_surfaces:
-  - claude.ai
-  - Claude Desktop
-  - Claude Cowork
-  - Claude Code
-risk_tier: 2
-requires_2pc_for_writes: true
 ---
 
 # Skill: Deliverability, DNS Auth & StackHeat™ v2 Audit
+
+> **WarmerStack MCP Tools:** `workspace_get_overview`, `domains_list_and_check_dns`, `mailboxes_list_and_warmup`, `deliverability_get_pulse`, `placement_list_runs`, `domains_stage_remediation`, `mailboxes_update_warmup_policy`, `placement_run_seed_test`
 
 ## 1. When to Activate
 

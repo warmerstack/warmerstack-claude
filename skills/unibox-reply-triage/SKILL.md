@@ -1,22 +1,11 @@
 ---
 name: unibox-reply-triage
 description: Triage Master Unibox prospect replies by sentiment under strict taint isolation, stage grounded reply drafts or 1-click send quotes, process permanent opt-outs, and update CRM deal stages in Claude.
-mcp_tools:
-  - unibox_list_triage_threads
-  - unibox_stage_or_send_reply
-  - suppressions_add_optout
-  - deals_list_pipeline
-  - deals_move_stage
-claude_surfaces:
-  - claude.ai
-  - Claude Desktop
-  - Claude Cowork
-  - Claude Code
-risk_tier: 2
-requires_2pc_for_writes: true
 ---
 
 # Skill: Master Unibox Reply Triage & CRM Deal Progression
+
+> **WarmerStack MCP Tools:** `unibox_list_triage_threads`, `unibox_stage_or_send_reply`, `suppressions_add_optout`, `deals_list_pipeline`, `deals_move_stage`
 
 ## 1. When to Activate
 

@@ -1,23 +1,11 @@
 ---
 name: icp-lead-discovery
 description: Parse B2B ICP criteria ($0), preview workspace leads, quote Universal Credit enrichment, enforce UK PECR Reg. 22 corporate compliance, and assemble prospect tables in Claude Artifacts or Cowork.
-mcp_tools:
-  - leads_parse_icp_preview
-  - leads_list_and_filter
-  - credits_get_balance_and_quote
-  - leads_enrich_and_verify_batch
-  - leads_promote_corporate_ready
-  - suppressions_add_optout
-claude_surfaces:
-  - claude.ai
-  - Claude Desktop
-  - Claude Cowork
-  - Claude Code
-risk_tier: 2
-requires_2pc_for_writes: true
 ---
 
 # Skill: Verified B2B ICP Lead Discovery & Compliance Review
+
+> **WarmerStack MCP Tools:** `leads_parse_icp_preview`, `leads_list_and_filter`, `credits_get_balance_and_quote`, `leads_enrich_and_verify_batch`, `leads_promote_corporate_ready`, `suppressions_add_optout`
 
 ## 1. When to Activate
 
