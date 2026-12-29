@@ -1,0 +1,28 @@
+{
+  "name": "warmerstack",
+  "displayName": "WarmerStack",
+  "version": "1.0.0",
+  "description": "Find verified B2B leads, audit email deliverability and DNS, draft spam-checked cold sequences, and triage Master Unibox replies with two-phase human sign-off.",
+  "author": {
+    "name": "WarmerStack",
+    "email": "support@warmerstack.com",
+    "url": "https://www.warmerstack.com"
+  },
+  "homepage": "https://www.warmerstack.com/integrations/ai",
+  "repository": "https://github.com/warmerstack/warmerstack-claude",
+  "license": "Proprietary",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://www.warmerstack.com/docs",
+  "supportUrl": "https://www.warmerstack.com/contact",
+  "privacyPolicyUrl": "https://www.warmerstack.com/privacy",
+  "termsOfServiceUrl": "https://www.warmerstack.com/terms",
+  "keywords": [
+    "b2b-sales",
+    "email-deliverability",
+    "lead-generation",
+    "outbound-sequences",
+    "crm",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
